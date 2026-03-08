@@ -1,0 +1,5 @@
+{
+  "name": "GridSync",
+  "description": "A high-performance, real-time collaborative spreadsheet with formula support and presence awareness.",
+  "requestFramePermissions": []
+}
